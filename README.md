@@ -1,12 +1,10 @@
-# Hi, I'm Ole 👋
+# Hi, I'm Björn 👋
 
 **Business Informatics student @ HWR Berlin · Building toward GRC & Application Security**
 
 I study how businesses and IT fit together, and I am working toward a role as a security consultant: the person who connects security requirements with the systems that have to meet them.
 
 **Currently learning:** ISO 27001 · BSI IT-Grundschutz
-
-**Looking for:** an information security internship in Vancouver, starting October 2027
 
 ## Tools
 
