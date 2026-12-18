@@ -4,7 +4,7 @@
 
 I study how businesses and IT fit together, and I am working toward a role as a security consultant: the person who connects security requirements with the systems that have to meet them.
 
-**Currently learning:** ISO 27001 · BSI IT-Grundschutz
+**Currently learning:** ISO 27001 · NIST CSF 2.0
 
 ## Tools
 
