@@ -25,7 +25,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&hide_rank=true&show_icons=true&hide_border=true&theme=transparent&title_color=2f81f7&icon_color=2f81f7&text_color=8b949e
+          options: username=${{ github.repository_owner }}&hide=stars,contribs&hide_rank=true&show_icons=true&hide_border=true&theme=transparent&title_color=2f81f7&icon_color=2f81f7&text_color=8b949e
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"   # never commit an error card
